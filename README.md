@@ -35,6 +35,7 @@ Este projeto entrega a **localização integral e definitiva para Português do 
 | **Jogo** | *The Adventures of Elliot: The Millennium Tales* (Square Enix) |
 | **Plataforma** | PC / Windows (Steam, Epic Games ou Standalone) |
 | **Versão Suportada** | **v1.0.0** (Arquivo base `Elliot-Windows.pak` de 3.683.149.111 bytes com SHA-256 `ecb89d2f5e7a3340baa1bc9bc6cfb79347dd4210f8b53cfb2572be38a8b55b47`) |
+| **Versão do Patch** | **v1.0.1** (94 correções editoriais e remoção de spoilers precoces sobre a v1.0.0) |
 | **Status da Tradução** | **100% Concluída e Homologada** (16.914 falas ativas auditadas) |
 | **Ativação no Jogo** | No menu de Opções / Configurações, selecione o idioma **Espanhol** (*o patch substitui cirurgicamente o slot `es` pelo Português do Brasil integral*) |
 | **Escopo Coberto** | • **História Principal:** Prólogo, Missões M01 a M06 e Epílogo completo<br/>• **Missões Secundárias:** Quests S01 a S04 completas<br/>• **Exploração e Mundo:** Todos os cenários de diálogos de NPCs das vilas e estradas<br/>• **Combate e Suporte:** Todas as mensagens táticas e falas de campo da fada Faie (`SupMsg`)<br/>• **Sistema & UI:** Tutoriais de combate, lojas, arsenal, magicitas (`魔石`), colecionáveis, menus de pausa e tela de encerramento |
@@ -44,13 +45,13 @@ Este projeto entrega a **localização integral e definitiva para Português do 
 
 ## ⚡ Instalação da Tradução (Jogador Final)
 
-Para jogar com a tradução aplicada, baixe o pacote pronto para uso na aba [Releases](https://github.com/) (`The_Adventures_of_Elliot_PTBR_v1.0.0.zip` ou `.rar`):
+Para jogar com a tradução aplicada, baixe o pacote pronto para uso na aba [Releases](https://github.com/Daniel-Leite-hub/Elliot-Localization-Framework/releases/latest) (`The_Adventures_of_Elliot_PTBR_v1.0.1.zip`):
 
 1. **Extraia o arquivo** compactado em qualquer pasta do seu computador.
 2. **Execute o instalador:** Dê um duplo clique em `ElliotAplicadorPTBRv2.exe` (ou `Abrir_Instalador.cmd`).
 3. **Instale:** O aplicador localiza automaticamente a pasta do jogo. Clique em **"Instalar Tradução"**. A injeção atômica é concluída em **menos de 2 segundos**!
 4. **Ative no Jogo:** Abra o jogo, vá em **Opções > Idioma** e selecione **Espanhol**. O jogo estará 100% em Português do Brasil!
-5. **Restauração:** Para voltar ao jogo original de fábrica a qualquer momento, abra o aplicador e clique em **"Restaurar Original"**.
+5. **Atualização / Restauração:** Para atualizar a partir da `v1.0.0` (ou voltar ao jogo original de fábrica), abra o aplicador e clique em **"Restaurar Original"** antes de instalar a nova versão.
 
 ---
 
